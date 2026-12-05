@@ -38,15 +38,18 @@ header {
     align-items: center;
 }
 
+/* LOGO ARCADIA */
+
 .logo {
-    font-size: 25px;
-    font-weight: bold;
-    color: #172554;
-    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
 }
 
-.logo span {
-    color: #d4a017;
+.logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
 }
 
 .nav-links {
