@@ -7,99 +7,302 @@
 
     <title>Arcadia UNICT | Associazione Universitaria</title>
 
-    <meta name="description" content="Arcadia UNICT: associazione universitaria, servizi, iniziative e opportunità per gli studenti.">
+    <meta name="description" content="Arcadia UNICT: associazione universitaria, servizi, iniziative e opportunità per gli studenti dell'Università di Catania.">
+
+    <meta name="theme-color" content="#003B80">
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <header>
+    <!-- HEADER -->
+
+    <header class="header">
+
         <nav class="navbar">
-            <div class="logo">
-                <a href="index.html">
-                    <img src="images/logo-arcadia.webp"
-                         alt="Logo ufficiale Arcadia">
-                </a>
-            </div>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
+
+            <a href="#home" class="brand">
+                <img src="images/logo-arcadia.webp" alt="Logo Arcadia UNICT">
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Apri menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
                 <li><a href="#chi-siamo">Chi siamo</a></li>
                 <li><a href="#servizi">Servizi</a></li>
                 <li><a href="#eventi">Eventi</a></li>
-                <li><a href="#contatti">Contatti</a></li>
+                <li><a href="#convenzioni">Convenzioni</a></li>
+                <li><a href="#contatti" class="nav-button">Contattaci</a></li>
             </ul>
+
         </nav>
+
     </header>
+
 
     <main>
 
-        <section class="hero">
+        <!-- HERO -->
+
+        <section class="hero" id="home">
+
             <div class="hero-content">
-                <h1>Il futuro universitario si costruisce insieme.</h1>
+
+                <span class="hero-label">ASSOCIAZIONE UNIVERSITARIA</span>
+
+                <h1>
+                    L'università è il nostro presente.
+                    <span>Il futuro lo costruiamo insieme.</span>
+                </h1>
 
                 <p>
                     Siamo Arcadia UNICT.
-                    Una realtà universitaria nata per rappresentare,
-                    supportare e valorizzare gli studenti.
+                    Una comunità di studenti, idee e opportunità
+                    che lavora per rendere migliore l'esperienza universitaria.
                 </p>
 
-                <a href="#chi-siamo" class="btn">
-                    Scopri Arcadia
-                </a>
+                <div class="hero-buttons">
+
+                    <a href="#chi-siamo" class="btn btn-primary">
+                        Scopri Arcadia
+                    </a>
+
+                    <a href="#servizi" class="btn btn-outline">
+                        I nostri servizi
+                    </a>
+
+                </div>
+
             </div>
+
+            <div class="hero-decoration">
+                <div class="decoration-circle"></div>
+            </div>
+
         </section>
 
-        <section id="chi-siamo" class="section">
-            <h2>Chi siamo</h2>
 
-            <p>
-                Arcadia UNICT è un'associazione universitaria
-                che mette al centro gli studenti, le loro esigenze,
-                le loro idee e il loro futuro.
-            </p>
+        <!-- CHI SIAMO -->
+
+        <section class="section about" id="chi-siamo">
+
+            <div class="section-heading">
+                <span class="eyebrow">LA NOSTRA IDENTITÀ</span>
+                <h2>Chi siamo</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <h3>Una comunità, tante idee, un unico obiettivo.</h3>
+
+                    <p>
+                        Arcadia UNICT è una realtà associativa universitaria
+                        che mette al centro gli studenti, le loro esigenze,
+                        le loro idee e il loro futuro.
+                    </p>
+
+                    <p>
+                        Crediamo nella partecipazione, nella collaborazione
+                        e nella possibilità di contribuire concretamente
+                        alla vita universitaria.
+                    </p>
+
+                    <a href="#contatti" class="text-link">
+                        Entra in contatto con noi →
+                    </a>
+
+                </div>
+
+                <div class="about-highlight">
+
+                    <div class="highlight-symbol">A</div>
+
+                    <h3>Insieme per l'università.</h3>
+
+                    <p>
+                        Partecipazione, rappresentanza e opportunità
+                        per la comunità studentesca.
+                    </p>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section id="servizi" class="section">
-            <h2>I nostri servizi</h2>
 
-            <div class="cards">
+        <!-- SERVIZI -->
 
-                <article class="card">
+        <section class="section services" id="servizi">
+
+            <div class="section-heading">
+                <span class="eyebrow">COSA FACCIAMO</span>
+                <h2>I nostri servizi</h2>
+                <div class="heading-line"></div>
+
+                <p>
+                    Un punto di riferimento per affrontare
+                    al meglio il percorso universitario.
+                </p>
+            </div>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+                    <div class="service-icon">01</div>
                     <h3>Orientamento</h3>
-                    <p>Supporto e informazioni per affrontare il percorso universitario.</p>
+                    <p>
+                        Informazioni e supporto per affrontare
+                        il percorso universitario.
+                    </p>
                 </article>
 
-                <article class="card">
+                <article class="service-card">
+                    <div class="service-icon">02</div>
                     <h3>Assistenza studenti</h3>
-                    <p>Un punto di riferimento per dubbi, necessità e problematiche universitarie.</p>
+                    <p>
+                        Ascolto e supporto per dubbi,
+                        necessità e problematiche universitarie.
+                    </p>
                 </article>
 
-                <article class="card">
-                    <h3>Eventi e iniziative</h3>
-                    <p>Attività, incontri e opportunità per vivere pienamente l'università.</p>
+                <article class="service-card">
+                    <div class="service-icon">03</div>
+                    <h3>Rappresentanza</h3>
+                    <p>
+                        Partecipazione e attenzione alle esigenze
+                        della comunità studentesca.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">04</div>
+                    <h3>Opportunità</h3>
+                    <p>
+                        Informazioni su iniziative, opportunità
+                        e attività per gli studenti.
+                    </p>
                 </article>
 
             </div>
+
         </section>
 
-        <section id="eventi" class="section">
-            <h2>Eventi e iniziative</h2>
-            <p>Presto troverai qui tutte le attività e gli appuntamenti di Arcadia UNICT.</p>
+
+        <!-- EVENTI -->
+
+        <section class="section events" id="eventi">
+
+            <div class="section-heading">
+                <span class="eyebrow">VIVI ARCADIA</span>
+                <h2>Eventi e iniziative</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="events-box">
+
+                <div>
+                    <h3>La vita universitaria è anche condivisione.</h3>
+
+                    <p>
+                        In questa sezione troverai eventi,
+                        incontri, iniziative e appuntamenti
+                        organizzati da Arcadia UNICT.
+                    </p>
+                </div>
+
+                <span class="events-symbol">A.</span>
+
+            </div>
+
         </section>
 
-        <section id="contatti" class="section">
-            <h2>Entra in contatto con noi</h2>
-            <p>Vuoi conoscere Arcadia o partecipare alle nostre attività?</p>
-            <p>Presto pubblicheremo tutti i nostri contatti.</p>
+
+        <!-- CONVENZIONI -->
+
+        <section class="section conventions" id="convenzioni">
+
+            <div class="section-heading">
+                <span class="eyebrow">VANTAGGI PER GLI STUDENTI</span>
+                <h2>Convenzioni e opportunità</h2>
+                <div class="heading-line"></div>
+
+                <p>
+                    Uno spazio dedicato alle collaborazioni
+                    e alle agevolazioni riservate agli studenti.
+                </p>
+            </div>
+
+            <div class="convention-placeholder">
+                <h3>Nuove opportunità in arrivo.</h3>
+                <p>
+                    Presto pubblicheremo tutte le convenzioni
+                    e le collaborazioni di Arcadia UNICT.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- CONTATTI -->
+
+        <section class="section contact" id="contatti">
+
+            <div class="contact-content">
+
+                <span class="eyebrow">RESTIAMO IN CONTATTO</span>
+
+                <h2>Il futuro si costruisce insieme.</h2>
+
+                <p>
+                    Hai una domanda, un'idea o vuoi conoscere
+                    meglio Arcadia UNICT?
+                    Saremo felici di entrare in contatto con te.
+                </p>
+
+                <a href="mailto:" class="btn btn-light">
+                    Contattaci
+                </a>
+
+            </div>
+
         </section>
 
     </main>
 
-    <footer>
-        <p>© 2026 Arcadia UNICT - Associazione Universitaria</p>
-        <p>Tutti i diritti riservati.</p>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <img src="images/logo-arcadia.webp" alt="Arcadia UNICT">
+                <p>Associazione Universitaria</p>
+            </div>
+
+            <div class="footer-info">
+                <h3>ARCADIA UNICT</h3>
+                <p>Partecipazione, idee e opportunità.</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="current-year"></span> Arcadia UNICT. Tutti i diritti riservati.</p>
+        </div>
+
     </footer>
+
 
     <script src="js/script.js"></script>
 
