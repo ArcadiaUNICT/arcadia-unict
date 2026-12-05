@@ -1,22 +1,54 @@
-/* =================================
+/* =========================================
    ARCADIA UNICT - JAVASCRIPT
-================================= */
+========================================= */
 
-// ANNO AUTOMATICO NEL FOOTER
+// MENU MOBILE
 
-const footer = document.querySelector("footer");
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
 
-if (footer) {
-    const currentYear = new Date().getFullYear();
+if (menuToggle && navLinks) {
 
-    footer.innerHTML = `
-        <p>© ${currentYear} Arcadia UNICT - Associazione Universitaria</p>
-        <p>Tutti i diritti riservati.</p>
-    `;
+    menuToggle.addEventListener("click", () => {
+
+        const isOpen = navLinks.classList.toggle("active");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Chiudi menu" : "Apri menu"
+        );
+
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            navLinks.classList.remove("active");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Apri menu");
+            menuToggle.textContent = "☰";
+
+        });
+
+    });
+
 }
 
 
-// ANIMAZIONE DI COMPARSA DELLE SEZIONI
+// ANNO AUTOMATICO
+
+const currentYear = document.getElementById("current-year");
+
+if (currentYear) {
+    currentYear.textContent = new Date().getFullYear();
+}
+
+
+// ANIMAZIONI ALLO SCORRIMENTO
 
 const sections = document.querySelectorAll(".section");
 
@@ -24,22 +56,26 @@ if ("IntersectionObserver" in window) {
 
     const observer = new IntersectionObserver((entries) => {
 
-        entries.forEach((entry) => {
+        entries.forEach(entry => {
 
             if (entry.isIntersecting) {
+
                 entry.target.classList.add("visible");
                 observer.unobserve(entry.target);
+
             }
 
         });
 
     }, {
-        threshold: 0.15
+        threshold: 0.1
     });
 
-    sections.forEach((section) => {
+    sections.forEach(section => {
+
         section.classList.add("reveal");
         observer.observe(section);
+
     });
 
 }
