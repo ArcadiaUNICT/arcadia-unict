@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "Benvenuti nel nuovo sito di Arcadia UNICT",
+        "category": "ARCADIA",
+        "description": "Uno spazio digitale dedicato agli studenti, alle iniziative e ai servizi dell'associazione.",
+        "publishedAt": "2026-12-05T14:00:00+01:00"
+    },
+    {
+        "id": 2,
+        "title": "Informazioni e aggiornamenti universitari",
+        "category": "UNIVERSITÀ",
+        "description": "Qui pubblicheremo comunicazioni e informazioni utili per la comunità studentesca.",
+        "publishedAt": "2026-12-04T10:00:00+01:00"
+    },
+    {
+        "id": 3,
+        "title": "Nuove opportunità per gli studenti",
+        "category": "OPPORTUNITÀ",
+        "description": "Uno spazio dedicato a iniziative, collaborazioni e opportunità.",
+        "publishedAt": "2026-12-03T09:00:00+01:00"
+    }
+]
